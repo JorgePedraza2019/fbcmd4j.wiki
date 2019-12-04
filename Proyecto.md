@@ -1,6 +1,8 @@
 **Proyecto:** El diagrama de flujo del proyecto es el siguiente: 
 
-https://i.pinimg.com/564x/49/6a/3e/496a3eba3df1f1ff496e65eb3d58f62e.jpg
+* https://i.pinimg.com/564x/49/6a/3e/496a3eba3df1f1ff496e65eb3d58f62e.jpg
+
+------------------------------------------------------------------------------------------------------------------------
 
 * **Clase:** App.java es la clase principal de nuestro programa el cual contiene todo el menú con el que interactúa el usuario y los permisos para conectar con Facebook.
 * **Variable:** Logger es una variable declarada dentro de la clase App para tener una conexión con el Facebook del usuario.
@@ -21,3 +23,5 @@ public_profile,email,user_age_range,user_birthday,user_friends,user_gender,user_
 * * Appender permite la conexión hacia donde se enviará el mensaje de log. 
 * * Filter permite filtrar los logs mediante distintos niveles, ya sea debug, error, info, entre otros (en este caso se utiliza el debug).
 * * Property permite acceder a la ruta de acceso del archivo que se creará, en este caso será el **out.log** (.../fbcmd4j/src/main/logs/out.log)
+
+-------------------------------------------------------------------------------------------------------------------------
